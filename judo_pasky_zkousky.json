@@ -1,0 +1,37 @@
+{
+    "bily": {
+        "pasek": "pasky/6kyu.png",
+        "zkouska": "zkousky/5,5.png"
+    },
+    "bilo_zluty": {
+        "pasek": "pasky/5,5kyu.png",
+        "zkouska": "zkousky/5.png"
+    },
+    "zluty": {
+        "pasek": "pasky/5kyu.png",
+        "zkouska": "zkousky/4,5.png"
+    },
+    "zluto_oranzovy": {
+        "pasek": "pasky/4,5kyu.png",
+        "zkouska": "zkousky/4.png"
+    },
+    "oranzovy": {
+        "pasek": "pasky/4kyu.png",
+        "zkouska": "zkousky/3,5.png"
+    },
+    "oranzovo_zeleny": {
+        "pasek": "pasky/3,5kyu.png",
+        "zkouska": "zkousky/3.png"
+    },
+    "zeleny": {
+        "pasek": "pasky/3kyu.png",
+        "zkouska": "zkousky/2.png"
+    },
+    "modry": {
+        "pasek": "pasky/2kyu.png",
+        "zkouska": "zkousky/1.png"
+    },
+    "hnedy": {
+        "pasek": "pasky/1kyu.png"
+    }
+}
